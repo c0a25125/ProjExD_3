@@ -85,7 +85,7 @@ class Bird:
         screen.blit(self.img, self.rct)
 
 
-class Beam:
+class Beam: #工科トンがビームを放てるようにするクラスです。
     """
     こうかとんが放つビームに関するクラス
     """
